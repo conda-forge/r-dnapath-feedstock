@@ -3,7 +3,7 @@
 
 package:
   name: r-dnapath
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: ec0ff2184e1a7cda813ed66dec7914950e6fe31f3c970aca2de1cc7d610a42b5
 
 build:
-  number: 1
+  number: 2
   rpaths:
     - lib/R/lib/
     - lib/
